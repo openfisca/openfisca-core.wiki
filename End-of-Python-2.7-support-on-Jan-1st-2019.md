@@ -49,7 +49,7 @@ See you soon!
 
 The OpenFisca team
 
-# ================== VERSION FRANÇAISE =======================
+# VERSION FRANÇAISE
 
 Bonjour à tou·te·s,
 
