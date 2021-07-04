@@ -5,6 +5,7 @@ Pour faciliter la création d'_issues_ et normaliser l'expression des besoins, l
 |---------------------------------------|--------------------------------------------------------------------------|----------------------------------------------------------------------------|-----------------------------------------------|
 | **Analyste** | Calculs macroscopiques sur populations réelles | Formules <br>Valeurs passées des barèmes | IPP <br>Doctorant·e·s |
 | **Commentateur** | Visualisations de données | Éditorialisation <br>Valeurs présentes des barèmes | DGAFP <br>Enseignant·e·s à PSE |
+| **Hébergeur** | Paquets déployables | Recettes de déploiement<br>Fourniture de service | Atos |
 | **Historien** | Valeurs passées des barèmes <br>Valeurs présentes des barèmes | Valeurs futures des barèmes | IPP |
 | **Lobbyiste** | Visualisations de données Calculs macroscopiques sur populations réelles | Valeurs théoriques de barèmes | MFRB <br>Cabinets de conseil <br>Parlementaires |
 | **Producteur** <br>_Expert technique_ | Calculs individuels sur foyers réels | Formules <br>Valeurs présentes des barèmes <br>Valeurs futures des barèmes | CNOUS <br>Ville de Paris <br>Sénégal <br>PNDS |
