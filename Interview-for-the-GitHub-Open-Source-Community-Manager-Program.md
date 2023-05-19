@@ -1,6 +1,6 @@
 ## Dear applicant, welcome!
 
-This page is here to enable you to book an interview with the Open Terms Archive core team. If the link was sent to you, it means we have reviewed and approved your profile, and we are curious to learn more about you and want to assess how it would feel to work together 🙂
+This page is here to enable you to book an interview with the OpenFisca core team. If the link was sent to you, it means we have reviewed and approved your profile, and we are curious to learn more about you and want to assess how it would feel to work together 🙂
 
 ### Interview process
 
