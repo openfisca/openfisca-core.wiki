@@ -49,7 +49,7 @@ As stated in our goals, what we want is to get a feel of how it would be to work
 
 ### Applying for an interview
 
-If all of the above sounds good to you, please edit the list of available slots below to ~cross out~ the one you want to join. You just need to cross it out, we'll figure out who you are by your GitHub authorship 🙂
+If all of the above sounds good to you, please edit the list of available slots below to add a ✔️ next to the ones you could join. You just need to add the mark, we'll figure out who you are by your GitHub authorship 🙂
 
 #### Available slots
 
