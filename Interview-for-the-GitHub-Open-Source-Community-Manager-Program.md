@@ -53,10 +53,10 @@ If all of the above sounds good to you, please edit the list of available slots 
 
 #### Available slots
 
-- Monday 22/05 at 14h15 UTC+2 ✔️
+- Monday 22/05 at 14h15 UTC+2 
 - Monday 22/05 at 16h45 UTC+2
 - Tuesday 23/05 at 14h15 UTC+2 ✔️
-- Tuesday 23/05 at 16h45 UTC+2
+- Tuesday 23/05 at 16h45 UTC+2 ✔️
 - Saturday 27/05 at 10h15 UTC+2
 - Saturday 27/05 at 16h45 UTC+2 ✔️
 - Sunday 28/05 at 13h30 UTC+2 ✔️
