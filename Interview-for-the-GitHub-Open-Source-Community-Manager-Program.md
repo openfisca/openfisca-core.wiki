@@ -22,7 +22,7 @@ The interview will last for a maximum duration of 60 minutes. The plan is as fol
 
 1. Check-in: we'll make a round of presentation and context disclosure (what is my name, where I am, how I feel in this moment). _Expected duration: 5-10 min._
 2. Reverse presentation of you: we will present what we have understood of your professional context and goals from reading your profile, and you will correct everything we understood wrong 😉 _Expected duration: 5 min._
-3. Reverse presentation of Open Terms Archive: you will present what you have understood of our context and goals, and we will clarify as needed. _Expected duration: 10 min._
+3. Reverse presentation of OpenFisca: you will present what you have understood of our context and goals, and we will clarify as needed. _Expected duration: 10 min._
 4. Jobs to be done: we will give several examples of cases that we are considering tasking your role with, and you will tell us how you would handle them. _Expected duration: 20 min._
 5. Closing: an opportunity to go back on some of what has been said, set expectations, and go through any final thoughts. _Expected duration: 5-10 min._
 
